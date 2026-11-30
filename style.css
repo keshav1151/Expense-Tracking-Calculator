@@ -1,0 +1,252 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f6fc;
+    color: #25263a;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: white;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #5145cd;
+}
+
+.logo span {
+    color: #ff8b5c;
+}
+
+.navbar p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* Main Container */
+.container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 25px;
+}
+
+/* Welcome Section */
+.welcome {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.welcome h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.welcome p {
+    color: #777;
+}
+
+.date-display {
+    color: #5145cd;
+    font-weight: bold;
+}
+
+/* Summary Cards */
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-bottom: 35px;
+}
+
+.summary-card {
+    padding: 27px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+}
+
+.summary-card p {
+    color: #777;
+    font-size: 15px;
+}
+
+.summary-card h2 {
+    font-size: 29px;
+    margin: 16px 0 10px;
+}
+
+.summary-card span {
+    font-size: 13px;
+    color: #999;
+}
+
+.balance-card { border-left: 5px solid #5145cd; }
+.income-card { border-left: 5px solid #16a36a; }
+.income-card h2 { color: #16a36a; }
+.expense-card { border-left: 5px solid #ed5757; }
+.expense-card h2 { color: #ed5757; }
+
+/* Form Section */
+.form-section,
+.history-section {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+}
+
+.form-section h2,
+.history-section h2 {
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.history-header select {
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    background: white;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #5145cd;
+}
+
+.add-btn {
+    margin-top: 25px;
+    padding: 14px 25px;
+    border: none;
+    background: #5145cd;
+    color: white;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.add-btn:hover { background: #3e34ae; }
+
+/* History Section */
+.history-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.history-header h2 { margin-bottom: 7px; }
+.history-header p { color: #888; font-size: 14px; }
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+th {
+    text-align: left;
+    padding: 15px 10px;
+    color: #777;
+    background: #f8f8fc;
+    font-size: 13px;
+}
+
+td {
+    padding: 17px 10px;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.income-text { color: #16a36a; font-weight: bold; }
+.expense-text { color: #ed5757; font-weight: bold; }
+
+.delete-btn {
+    border: none;
+    background: #fff0f0;
+    color: #ed5757;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.delete-btn:hover { background: #ffe0e0; }
+
+#empty-message {
+    text-align: center;
+    padding: 30px;
+    color: #999;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #25263a;
+    color: white;
+    font-size: 14px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .navbar { padding: 20px 5%; }
+    .navbar p { display: none; }
+    .container { margin: 25px auto; padding: 0 15px; }
+    .summary-cards { grid-template-columns: 1fr; }
+    .form-grid { grid-template-columns: 1fr; }
+    .welcome {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+    .history-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .form-section,
+    .history-section { padding: 20px; }
+}
